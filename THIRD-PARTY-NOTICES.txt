@@ -1,0 +1,29 @@
+MHW Quest Autostart - Third-Party Notices
+=========================================
+
+Distributed file
+----------------
+The distributable archive QuestAutostart.zip contains one file:
+- nativePC/plugins/QuestAutostart.dll
+  Original code by the MHW Quest Autostart authors, released under the MIT
+  License (see LICENSE). The compiled DLL imports only KERNEL32.dll, a
+  standard Microsoft Windows system component supplied by the operating
+  system. KERNEL32.dll is not included.
+
+Source repository files (not in the archive)
+-------------------------------------------
+- src/dllmain.cpp, README.md, LICENSE, THIRD-PARTY-NOTICES.txt
+
+Third-party code
+----------------
+No third-party source code, libraries, or runtime files are bundled in the
+DLL or archive. No third-party license notices are required for the DLL.
+
+Not included (separate requirements)
+------------------------------------
+- Stracker's Loader is required to load the plugin. It is a separate project,
+  installed separately by the user, and is not included in or redistributed
+  with this project.
+- Monster Hunter: World is a separate commercial game. Game files are not
+  included in or redistributed with this project. Monster Hunter: World is a
+  trademark of CAPCOM CO., LTD.
